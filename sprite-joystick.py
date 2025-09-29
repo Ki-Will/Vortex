@@ -2,10 +2,12 @@ import pygame
 import random
 import serial
 
+import utils.transport
+import utils.session
 pygame.init()
 win_width, win_height = 800, 600
 win = pygame.display.set_mode((win_width, win_height))
-pygame.display.set_caption("Car Dodge Game")
+pygame.display.set_caption("Car Dodge Game - Vortex")
 
 car_images = [
     pygame.image.load("assets/car1.png"),
